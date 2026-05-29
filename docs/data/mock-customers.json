@@ -1,0 +1,141 @@
+[
+  {
+    "clientId": "CLI-1001",
+    "name": "Ana Pereira",
+    "phone": "(48) 99999-0101",
+    "city": "Florianopolis",
+    "plan": "600 Mega",
+    "acsId": "ONT-A1B2C3",
+    "devices": [
+      {
+        "hostname": "Ana-iPhone",
+        "ssid": "CasaPereira",
+        "band": "2.4GHz",
+        "avgRssiDbm": -73,
+        "channel": 6,
+        "channelUtilization": 82,
+        "interference": 70
+      },
+      {
+        "hostname": "TV-Sala",
+        "ssid": "CasaPereira",
+        "band": "2.4GHz",
+        "avgRssiDbm": -77,
+        "channel": 6,
+        "channelUtilization": 86,
+        "interference": 74
+      },
+      {
+        "hostname": "Notebook",
+        "ssid": "CasaPereira",
+        "band": "5GHz",
+        "avgRssiDbm": -66,
+        "channel": 44,
+        "channelUtilization": 45,
+        "interference": 22
+      }
+    ]
+  },
+  {
+    "clientId": "CLI-1002",
+    "name": "Bruno Martins",
+    "phone": "(48) 99999-0102",
+    "city": "Sao Jose",
+    "plan": "800 Mega",
+    "acsId": "ONT-D4E5F6",
+    "devices": [
+      {
+        "hostname": "Galaxy-S23",
+        "ssid": "Martins_5G",
+        "band": "5GHz",
+        "avgRssiDbm": -58,
+        "channel": 149,
+        "channelUtilization": 34,
+        "interference": 18
+      },
+      {
+        "hostname": "MacBook",
+        "ssid": "Martins_5G",
+        "band": "5GHz",
+        "avgRssiDbm": -61,
+        "channel": 149,
+        "channelUtilization": 38,
+        "interference": 21
+      }
+    ]
+  },
+  {
+    "clientId": "CLI-1003",
+    "name": "Carla Souza",
+    "phone": "(48) 99999-0103",
+    "city": "Palhoca",
+    "plan": "400 Mega",
+    "acsId": "ONT-G7H8I9",
+    "devices": [
+      {
+        "hostname": "Moto-G",
+        "ssid": "CasaCarla",
+        "band": "2.4GHz",
+        "avgRssiDbm": -80,
+        "channel": 11,
+        "channelUtilization": 91,
+        "interference": 83
+      },
+      {
+        "hostname": "Camera-Quintal",
+        "ssid": "CasaCarla",
+        "band": "2.4GHz",
+        "avgRssiDbm": -78,
+        "channel": 11,
+        "channelUtilization": 88,
+        "interference": 79
+      },
+      {
+        "hostname": "TV-Quarto",
+        "ssid": "CasaCarla",
+        "band": "2.4GHz",
+        "avgRssiDbm": -76,
+        "channel": 11,
+        "channelUtilization": 90,
+        "interference": 81
+      }
+    ]
+  },
+  {
+    "clientId": "CLI-1004",
+    "name": "Diego Lima",
+    "phone": "(48) 99999-0104",
+    "city": "Biguacu",
+    "plan": "500 Mega",
+    "acsId": "ONT-J1K2L3",
+    "devices": [
+      {
+        "hostname": "iPad",
+        "ssid": "LimaCasa",
+        "band": "2.4GHz",
+        "avgRssiDbm": -69,
+        "channel": 1,
+        "channelUtilization": 78,
+        "interference": 66
+      },
+      {
+        "hostname": "Console",
+        "ssid": "LimaCasa",
+        "band": "2.4GHz",
+        "avgRssiDbm": -67,
+        "channel": 1,
+        "channelUtilization": 74,
+        "interference": 60
+      },
+      {
+        "hostname": "Notebook-Di",
+        "ssid": "LimaCasa_5G",
+        "band": "5GHz",
+        "avgRssiDbm": -62,
+        "channel": 40,
+        "channelUtilization": 43,
+        "interference": 25
+      }
+    ]
+  }
+]

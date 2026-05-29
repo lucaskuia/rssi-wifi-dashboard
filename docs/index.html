@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Piloto OLT Cloud - Wi-Fi Ruim</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">RSSI</span>
+        <div>
+          <p class="eyebrow">Piloto OLT Cloud</p>
+          <h1>Clientes com Wi-Fi ruim</h1>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="source" id="sourceStatus">GitHub Pages</div>
+        <button class="ghost-button" id="refreshButton" type="button">Atualizar</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro" aria-label="Visao geral">
+        <div>
+          <h2>Clientes priorizados por dispositivos com RSSI ruim</h2>
+          <p>A tela principal mostra cada cliente uma vez. Abra o cliente para ver os dispositivos com sinal ruim.</p>
+        </div>
+        <div class="updated" id="updatedAt">Aguardando dados</div>
+      </section>
+
+      <section class="summary-grid" aria-label="Resumo">
+        <article class="metric metric-total">
+          <span>Clientes</span>
+          <strong id="totalCount">0</strong>
+          <small>avaliados</small>
+        </article>
+        <article class="metric metric-critical">
+          <span>Com Wi-Fi ruim</span>
+          <strong id="criticalCount">0</strong>
+          <small>clientes afetados</small>
+        </article>
+        <article class="metric metric-attention">
+          <span>Dispositivos ruins</span>
+          <strong id="attentionCount">0</strong>
+          <small>RSSI <= -75 dBm</small>
+        </article>
+        <article class="metric metric-normal">
+          <span>Em atencao</span>
+          <strong id="normalCount">0</strong>
+          <small>-75 a -67 dBm</small>
+        </article>
+      </section>
+
+      <section class="toolbar" id="listToolbar" aria-label="Filtros">
+        <div class="tabs" role="tablist" aria-label="Prioridade">
+          <button class="tab active" data-filter="all" type="button">Todos</button>
+          <button class="tab" data-filter="bad" type="button">Com sinal ruim</button>
+          <button class="tab" data-filter="ok" type="button">Sem sinal ruim</button>
+        </div>
+        <label class="search" aria-label="Buscar cliente">
+          <input id="searchInput" type="search" placeholder="Cliente, cidade ou ONT" />
+        </label>
+      </section>
+
+      <section class="layout" id="listView">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Cliente</th>
+                <th>Score</th>
+                <th>Dispositivos ruins</th>
+                <th>Pior RSSI</th>
+                <th>RSSI medio</th>
+                <th>Total Wi-Fi</th>
+              </tr>
+            </thead>
+            <tbody id="customersTable"></tbody>
+          </table>
+        </div>
+
+        <aside class="detail" id="detailPanel" aria-label="Detalhe do cliente">
+          <p class="empty">Selecione um cliente para abrir a lista de dispositivos com sinal ruim.</p>
+        </aside>
+      </section>
+
+      <section class="customer-screen hidden" id="customerView" aria-label="Dispositivos ruins do cliente">
+        <button class="ghost-button back-button" id="backButton" type="button">Voltar</button>
+        <div class="customer-head" id="customerHead"></div>
+        <div class="device-list-large" id="badDevicesList"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
